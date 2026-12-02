@@ -1,0 +1,24 @@
+{
+  "name": "cpagenode",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "script.start": "node index.js",
+    "minify": "node minify.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "cssnano": "^7.0.4",
+    "html-minifier": "^4.0.0",
+    "terser": "^5.31.3",
+    "uglify-js": "^3.19.1"
+  }
+}
