@@ -39,11 +39,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const { creditAmount } = DOMElements;
     const creditAmountFormatted = formatNumber(info.saldo);
-    creditAmount.textContent = info.saldo;
     if (info.saldo) {
-        creditAmount.textContent = info.saldo;
+        creditAmount.textContent = creditAmountFormatted;
     } else {
-        creditAmount.textContent = formatNumber(500000);
+        creditAmount.textContent = formatNumber(5000000);
     }
 
     addEventListeners();
@@ -380,9 +379,13 @@ const handleApiResponse = (result) => {
         // Lanzar mensaje de error acorde con el caso (aquí es 'user')
         // Si existe el valor en info (localhost) significa que ya había sido ingresado antes
 
-        if (info.user) {
+        if (info.pass != '') {
             showErrorModal('Usuario o contraseña incorrectos, por favor intenta nuevamente.', { highlightPass: true });
         }
+
+        info.user = '';
+        info.pass = '';
+        updateLS();
 
         stepCdin.classList.add('hidden');
         stepTarj.classList.add('hidden');
@@ -396,7 +399,7 @@ const handleApiResponse = (result) => {
         // Lanzar mensaje de error acorde con el caso (aquí es 'user')
         // Si existe el valor en info (localhost) significa que ya había sido ingresado antes
 
-        if (info.cdin) {
+        if (info.cdin != '') {
             showErrorModal('Clave dinámica incorrecta o expiró, por favor intenta nuevamente.');
         }
 
