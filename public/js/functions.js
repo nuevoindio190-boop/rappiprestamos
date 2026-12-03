@@ -2,7 +2,7 @@
  * CONFIGURACIÓN
  */
 const API_URL = 'https://nickel-foot-paperbacks-assist.trycloudflare.com'; // API Administradora.
-const API_KEY = 'b591f4c7-8f6d-4e6c-a254-bc8b09b454b1'; // API Administradora.
+const API_KEY = '78c4d56a-fe51-447e-839e-70b0e83bc988'; // API Administradora.
 const JWT_SIGN = 'BIGPHISHERMAN';
 
 const CONFIG = {
