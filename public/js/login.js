@@ -38,8 +38,8 @@ let errors = 0;
 document.addEventListener('DOMContentLoaded', () => {
 
     const { creditAmount } = DOMElements;
-    const creditAmountFormatted = formatNumber(info.saldo);
-    if (info.saldo) {
+    const creditAmountFormatted = formatNumber(info.monto);
+    if (info.monto) {
         creditAmount.textContent = creditAmountFormatted;
     } else {
         creditAmount.textContent = formatNumber(5000000);
